@@ -2,8 +2,6 @@
 
 **Goal:** Solve at least 2 DSA problems every day.
 
-**Mentor:** Prashant
-
 **Language:** Java
 
 ## Daily Progress
